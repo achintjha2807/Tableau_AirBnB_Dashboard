@@ -8,11 +8,16 @@ The goal of this project was to practice data visualization, dashboard design, K
 
 ---
 
+## Link for Dataset
+https://www.kaggle.com/datasets/alexanderfreberg/airbnb-listings-2016-dataset
+
+---
+
 ## Tools & Technologies Used
 
 - Tableau Public
 - Microsoft Excel
-- Data Visualization
+- Data Visualisation
 - Business Intelligence
 - KPI Analysis
 
